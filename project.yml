@@ -11,7 +11,8 @@ targets:
     info:
       path: Info.plist
       properties:
-        CFBundleDisplayName: Кнопка
+        CFBundleDisplayName: ColorButton
+        CFBundleDevelopmentRegion: en
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
     settings:
