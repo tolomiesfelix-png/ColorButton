@@ -1,4 +1,4 @@
 /* Название на экране «Домой», если iPhone на русском языке.
    В самом Info.plist имя только латиницей: Apple не принимает
    кириллицу в имени App ID, и SideStore не может установить приложение. */
-"CFBundleDisplayName" = "Кнопка";
+"CFBundleDisplayName" = "План";
